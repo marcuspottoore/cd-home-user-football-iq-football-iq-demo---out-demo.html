@@ -1,0 +1,252 @@
+[
+  {
+    "player_id": "DB-Veteran",
+    "position": "DB",
+    "plays": 60,
+    "composite": 77.5,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 60.0,
+        "n": 120,
+        "reliability": "high",
+        "percentile": 100.0
+      },
+      "reaction_time": {
+        "score": 70.4,
+        "n": 100,
+        "reliability": "high",
+        "percentile": 75.0
+      },
+      "assignment_discipline": {
+        "score": 94.5,
+        "n": 60,
+        "reliability": "high",
+        "percentile": 100.0
+      },
+      "situational_awareness": {
+        "score": 76.7,
+        "n": 67,
+        "reliability": "high",
+        "percentile": 100.0
+      },
+      "decision_making": {
+        "score": 80.3,
+        "n": 47,
+        "reliability": "high",
+        "percentile": 100.0
+      },
+      "adaptability": {
+        "score": 73.4,
+        "n": 24,
+        "reliability": "high",
+        "percentile": 75.0
+      },
+      "communication": {
+        "score": 84.6,
+        "n": 36,
+        "reliability": "high",
+        "percentile": 100.0
+      }
+    }
+  },
+  {
+    "player_id": "DB-Athlete",
+    "position": "DB",
+    "plays": 60,
+    "composite": 61.8,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 34.8,
+        "n": 120,
+        "reliability": "high",
+        "percentile": 0.0
+      },
+      "reaction_time": {
+        "score": 79.8,
+        "n": 98,
+        "reliability": "high",
+        "percentile": 100.0
+      },
+      "assignment_discipline": {
+        "score": 75.8,
+        "n": 60,
+        "reliability": "high",
+        "percentile": 25.0
+      },
+      "situational_awareness": {
+        "score": 40.7,
+        "n": 65,
+        "reliability": "high",
+        "percentile": 25.0
+      },
+      "decision_making": {
+        "score": 68.4,
+        "n": 47,
+        "reliability": "high",
+        "percentile": 75.0
+      },
+      "adaptability": {
+        "score": 74.2,
+        "n": 24,
+        "reliability": "high",
+        "percentile": 100.0
+      },
+      "communication": {
+        "score": 52.6,
+        "n": 36,
+        "reliability": "high",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "DB-Rookie",
+    "position": "DB",
+    "plays": 60,
+    "composite": 52.6,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 42.6,
+        "n": 72,
+        "reliability": "high",
+        "percentile": 25.0
+      },
+      "reaction_time": {
+        "score": 57.5,
+        "n": 88,
+        "reliability": "high",
+        "percentile": 50.0
+      },
+      "assignment_discipline": {
+        "score": 79.9,
+        "n": 60,
+        "reliability": "high",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 40.7,
+        "n": 76,
+        "reliability": "high",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 54.4,
+        "n": 40,
+        "reliability": "high",
+        "percentile": 25.0
+      },
+      "adaptability": {
+        "score": 34.5,
+        "n": 19,
+        "reliability": "high",
+        "percentile": 0.0
+      },
+      "communication": {
+        "score": 48.8,
+        "n": 39,
+        "reliability": "high",
+        "percentile": 25.0
+      }
+    }
+  },
+  {
+    "player_id": "DB-Starter",
+    "position": "DB",
+    "plays": 60,
+    "composite": 64.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 51.9,
+        "n": 81,
+        "reliability": "high",
+        "percentile": 75.0
+      },
+      "reaction_time": {
+        "score": 57.5,
+        "n": 96,
+        "reliability": "high",
+        "percentile": 25.0
+      },
+      "assignment_discipline": {
+        "score": 87.9,
+        "n": 60,
+        "reliability": "high",
+        "percentile": 75.0
+      },
+      "situational_awareness": {
+        "score": 57.6,
+        "n": 66,
+        "reliability": "high",
+        "percentile": 75.0
+      },
+      "decision_making": {
+        "score": 64.9,
+        "n": 41,
+        "reliability": "high",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 53.3,
+        "n": 22,
+        "reliability": "high",
+        "percentile": 50.0
+      },
+      "communication": {
+        "score": 69.7,
+        "n": 35,
+        "reliability": "high",
+        "percentile": 75.0
+      }
+    }
+  },
+  {
+    "player_id": "DB-Backup",
+    "position": "DB",
+    "plays": 60,
+    "composite": 47.3,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 43.1,
+        "n": 74,
+        "reliability": "high",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 39.3,
+        "n": 89,
+        "reliability": "high",
+        "percentile": 0.0
+      },
+      "assignment_discipline": {
+        "score": 73.4,
+        "n": 60,
+        "reliability": "high",
+        "percentile": 0.0
+      },
+      "situational_awareness": {
+        "score": 32.7,
+        "n": 66,
+        "reliability": "high",
+        "percentile": 0.0
+      },
+      "decision_making": {
+        "score": 49.1,
+        "n": 37,
+        "reliability": "high",
+        "percentile": 0.0
+      },
+      "adaptability": {
+        "score": 39.9,
+        "n": 17,
+        "reliability": "high",
+        "percentile": 25.0
+      },
+      "communication": {
+        "score": 45.1,
+        "n": 38,
+        "reliability": "high",
+        "percentile": 0.0
+      }
+    }
+  }
+]

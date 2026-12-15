@@ -1,0 +1,21 @@
+== Convergent validity (150 plays/player) ==
+metric                      t=0.1  t=0.3  t=0.5  t=0.7  t=0.9   rho
+Pre-snap recognition         37.6   40.2   47.7   49.7   65.0  +1.00
+Reaction time                31.9   38.9   54.4   64.2   81.9  +1.00
+Assignment discipline        60.5   69.1   80.7   90.0   97.0  +1.00
+Situational awareness        31.3   34.9   50.3   64.9   82.4  +1.00
+Decision-making              40.5   59.2   58.7   68.9   88.5  +0.90
+Adaptability                 19.1   32.1   46.5   59.7   89.0  +1.00
+Communication                26.9   39.5   59.8   72.6   92.7  +1.00
+Composite                    37.3   46.6   57.5   67.4   84.5
+
+== Discriminant validity: score change low(0.1) -> high(0.9) when only one trait varies ==
+varied trait   Pre-snap r Reaction t Assignment Situationa Decision-m Adaptabili Communicat
+recognition        +27.8*      -0.2      +12.6       +5.5       -3.1       +2.1       +5.2 
+reaction            -6.8      +46.0*      +2.5      +15.9      +15.9       +5.8      +10.6 
+discipline          +0.0       +7.4      +16.4*      +0.0       -3.9      +20.4       +4.4 
+awareness           -3.9       -1.5       +7.7      +33.0*      -3.5       +3.9       +1.9 
+decision            +0.0       -0.1       +0.0       +0.0      +37.9*      +0.0       +0.0 
+adaptability        +0.0       +2.0       +0.0       +0.0       -6.3      +45.6*      +2.1 
+communication       -3.9       +6.4       -1.5       -3.3       +1.6       +2.9      +50.3*
+(* = the metric that should respond)

@@ -1,0 +1,15 @@
+{
+  "2022091200-64": {
+    "passer_id": "38577",
+    "target_id": "52536",
+    "events": {"pressure": 39, "breakdown": 41},
+    "assignments": {
+      "47857": {"kind": "man", "target_id": "52536", "alignment": [57, 41], "radius": 2.5,
+                "motion_rule": "travel"},
+      "43294": {"kind": "zone", "landmark": [63, 36], "radius": 4, "alignment": [61, 42],
+                "post_motion_alignment": [61, 35], "motion_rule": "bump", "area_radius": 8},
+      "52536": {"kind": "route", "waypoints": [[50, 32], [62, 32], [66, 26]]}
+    },
+    "comms": [{"frame": 18, "player_id": "43294", "kind": "point"}]
+  }
+}

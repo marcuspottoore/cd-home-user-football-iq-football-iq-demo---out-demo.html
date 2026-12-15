@@ -1,0 +1,3818 @@
+[
+  {
+    "player_id": "2495116",
+    "name": "Allen Bailey",
+    "team": "KC",
+    "position": "DE",
+    "plays": 61,
+    "composite": 48.8,
+    "composite_percentile": 36.36363636363637,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.8,
+        "n": 21,
+        "reliability": "high",
+        "percentile": 36.36363636363637
+      },
+      "reaction_time": {
+        "score": 48.3,
+        "n": 72,
+        "reliability": "high",
+        "percentile": 36.36363636363637
+      },
+      "assignment_discipline": {
+        "score": 48.1,
+        "n": 31,
+        "reliability": "high",
+        "percentile": 18.181818181818183
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 48.6,
+        "n": 27,
+        "reliability": "high",
+        "percentile": 36.36363636363637
+      },
+      "adaptability": {
+        "score": 48.8,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 45.45454545454545
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2495131",
+    "name": "Marcus Cannon",
+    "team": "NE",
+    "position": "T",
+    "plays": 74,
+    "composite": 56.2,
+    "composite_percentile": 90.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 57.9,
+        "n": 74,
+        "reliability": "high",
+        "percentile": 90.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "communication": {
+        "score": 52.6,
+        "n": 10,
+        "reliability": "low",
+        "percentile": 95.0
+      }
+    }
+  },
+  {
+    "player_id": "2495232",
+    "name": "Nate Solder",
+    "team": "NE",
+    "position": "T",
+    "plays": 74,
+    "composite": 56.6,
+    "composite_percentile": 100.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 58.3,
+        "n": 74,
+        "reliability": "high",
+        "percentile": 100.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "communication": {
+        "score": 52.6,
+        "n": 10,
+        "reliability": "low",
+        "percentile": 95.0
+      }
+    }
+  },
+  {
+    "player_id": "2495340",
+    "name": "Anthony Sherman",
+    "team": "KC",
+    "position": "FB",
+    "plays": 11,
+    "composite": 48.5,
+    "composite_percentile": 28.571428571428573,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 48.5,
+        "n": 11,
+        "reliability": "medium",
+        "percentile": 42.857142857142854
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 14.285714285714286
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2495469",
+    "name": "Dion Lewis",
+    "team": "NE",
+    "position": "RB",
+    "plays": 6,
+    "composite": 45.5,
+    "composite_percentile": 14.285714285714286,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 43.5,
+        "n": 6,
+        "reliability": "low",
+        "percentile": 14.285714285714286
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 50.5,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 57.142857142857146
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2495481",
+    "name": "Lawrence Guy",
+    "team": "NE",
+    "position": "DE",
+    "plays": 24,
+    "composite": 44.6,
+    "composite_percentile": 0.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 32.7,
+        "n": 5,
+        "reliability": "low",
+        "percentile": 0.0
+      },
+      "reaction_time": {
+        "score": 51.1,
+        "n": 31,
+        "reliability": "high",
+        "percentile": 63.63636363636363
+      },
+      "assignment_discipline": {
+        "score": 49.8,
+        "n": 12,
+        "reliability": "high",
+        "percentile": 27.272727272727273
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 39.4,
+        "n": 12,
+        "reliability": "high",
+        "percentile": 0.0
+      },
+      "adaptability": {
+        "score": 46.9,
+        "n": 2,
+        "reliability": "low",
+        "percentile": 27.272727272727273
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2495493",
+    "name": "Justin Houston",
+    "team": "KC",
+    "position": "OLB",
+    "plays": 74,
+    "composite": 50.8,
+    "composite_percentile": 44.44444444444444,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 57.7,
+        "n": 29,
+        "reliability": "high",
+        "percentile": 88.88888888888889
+      },
+      "reaction_time": {
+        "score": 50.6,
+        "n": 81,
+        "reliability": "high",
+        "percentile": 44.44444444444444
+      },
+      "assignment_discipline": {
+        "score": 38.3,
+        "n": 36,
+        "reliability": "high",
+        "percentile": 0.0
+      },
+      "situational_awareness": {
+        "score": 48.2,
+        "n": 7,
+        "reliability": "low",
+        "percentile": 0.0
+      },
+      "decision_making": {
+        "score": 52.4,
+        "n": 35,
+        "reliability": "high",
+        "percentile": 77.77777777777777
+      },
+      "adaptability": {
+        "score": 62.9,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 100.0
+      },
+      "communication": {
+        "score": 55.9,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 77.77777777777777
+      }
+    }
+  },
+  {
+    "player_id": "2495561",
+    "name": "Alan Branch",
+    "team": "NE",
+    "position": "DT",
+    "plays": 41,
+    "composite": 47.5,
+    "composite_percentile": 18.181818181818183,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 48.0,
+        "n": 10,
+        "reliability": "medium",
+        "percentile": 27.272727272727273
+      },
+      "reaction_time": {
+        "score": 43.0,
+        "n": 46,
+        "reliability": "high",
+        "percentile": 0.0
+      },
+      "assignment_discipline": {
+        "score": 52.1,
+        "n": 19,
+        "reliability": "high",
+        "percentile": 63.63636363636363
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 41.1,
+        "n": 19,
+        "reliability": "high",
+        "percentile": 9.090909090909092
+      },
+      "adaptability": {
+        "score": 59.3,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 100.0
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2495621",
+    "name": "David Harris",
+    "team": "NE",
+    "position": "OLB",
+    "plays": 2,
+    "composite": 51.6,
+    "composite_percentile": 66.66666666666667,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 38.888888888888886
+      },
+      "reaction_time": {
+        "score": 57.9,
+        "n": 2,
+        "reliability": "low",
+        "percentile": 88.88888888888889
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 38.888888888888886
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 33.333333333333336
+      },
+      "decision_making": {
+        "score": 47.4,
+        "n": 2,
+        "reliability": "low",
+        "percentile": 33.333333333333336
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 44.44444444444444
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 27.77777777777778
+      }
+    }
+  },
+  {
+    "player_id": "2504211",
+    "name": "Tom Brady",
+    "team": "NE",
+    "position": "QB",
+    "plays": 74,
+    "composite": 61.9,
+    "composite_percentile": null,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": null
+      },
+      "reaction_time": {
+        "score": 64.7,
+        "n": 37,
+        "reliability": "high",
+        "percentile": null
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": null
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": null
+      },
+      "decision_making": {
+        "score": 59.7,
+        "n": 37,
+        "reliability": "high",
+        "percentile": null
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": null
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": null
+      }
+    }
+  },
+  {
+    "player_id": "2506340",
+    "name": "Alex Smith",
+    "team": "KC",
+    "position": "QB",
+    "plays": 64,
+    "composite": 58.8,
+    "composite_percentile": null,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": null
+      },
+      "reaction_time": {
+        "score": 42.1,
+        "n": 35,
+        "reliability": "high",
+        "percentile": null
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": null
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": null
+      },
+      "decision_making": {
+        "score": 71.7,
+        "n": 34,
+        "reliability": "high",
+        "percentile": null
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": null
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": null
+      }
+    }
+  },
+  {
+    "player_id": "2506353",
+    "name": "Derrick Johnson",
+    "team": "KC",
+    "position": "ILB",
+    "plays": 74,
+    "composite": 51.3,
+    "composite_percentile": 55.55555555555556,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 40.6,
+        "n": 17,
+        "reliability": "high",
+        "percentile": 11.11111111111111
+      },
+      "reaction_time": {
+        "score": 43.9,
+        "n": 89,
+        "reliability": "high",
+        "percentile": 11.11111111111111
+      },
+      "assignment_discipline": {
+        "score": 59.0,
+        "n": 28,
+        "reliability": "high",
+        "percentile": 100.0
+      },
+      "situational_awareness": {
+        "score": 62.2,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 77.77777777777777
+      },
+      "decision_making": {
+        "score": 59.0,
+        "n": 44,
+        "reliability": "high",
+        "percentile": 88.88888888888889
+      },
+      "adaptability": {
+        "score": 35.9,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 11.11111111111111
+      },
+      "communication": {
+        "score": 67.4,
+        "n": 4,
+        "reliability": "low",
+        "percentile": 100.0
+      }
+    }
+  },
+  {
+    "player_id": "2507948",
+    "name": "Frank Zombo",
+    "team": "KC",
+    "position": "OLB",
+    "plays": 6,
+    "composite": 57.6,
+    "composite_percentile": 100.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 59.0,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 100.0
+      },
+      "reaction_time": {
+        "score": 54.5,
+        "n": 8,
+        "reliability": "medium",
+        "percentile": 66.66666666666667
+      },
+      "assignment_discipline": {
+        "score": 46.8,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 22.22222222222222
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 33.333333333333336
+      },
+      "decision_making": {
+        "score": 64.3,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 100.0
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 44.44444444444444
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 27.77777777777778
+      }
+    }
+  },
+  {
+    "player_id": "2508101",
+    "name": "James Develin",
+    "team": "NE",
+    "position": "FB",
+    "plays": 18,
+    "composite": 63.1,
+    "composite_percentile": 85.71428571428571,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 63.1,
+        "n": 18,
+        "reliability": "high",
+        "percentile": 85.71428571428571
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 14.285714285714286
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2530515",
+    "name": "Chris Hogan",
+    "team": "NE",
+    "position": "WR",
+    "plays": 67,
+    "composite": 53.4,
+    "composite_percentile": 62.5,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 56.9,
+        "n": 69,
+        "reliability": "high",
+        "percentile": 62.5
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 48.3,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 25.0
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2530794",
+    "name": "Ron Parker",
+    "team": "KC",
+    "position": "FS",
+    "plays": 74,
+    "composite": 50.0,
+    "composite_percentile": 50.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 54.5,
+        "n": 11,
+        "reliability": "medium",
+        "percentile": 71.42857142857143
+      },
+      "reaction_time": {
+        "score": 47.5,
+        "n": 84,
+        "reliability": "high",
+        "percentile": 42.857142857142854
+      },
+      "assignment_discipline": {
+        "score": 49.4,
+        "n": 31,
+        "reliability": "high",
+        "percentile": 57.142857142857146
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 42.857142857142854
+      },
+      "decision_making": {
+        "score": 50.8,
+        "n": 22,
+        "reliability": "high",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 47.4,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2532945",
+    "name": "Mitchell Schwartz",
+    "team": "KC",
+    "position": "T",
+    "plays": 64,
+    "composite": 53.9,
+    "composite_percentile": 80.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 54.4,
+        "n": 64,
+        "reliability": "high",
+        "percentile": 80.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "communication": {
+        "score": 51.3,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 65.0
+      }
+    }
+  },
+  {
+    "player_id": "2533046",
+    "name": "Dwayne Allen",
+    "team": "NE",
+    "position": "TE",
+    "plays": 25,
+    "composite": 51.6,
+    "composite_percentile": 75.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 52.5,
+        "n": 26,
+        "reliability": "high",
+        "percentile": 50.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 48.4,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 25.0
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2533057",
+    "name": "Dont'a Hightower",
+    "team": "NE",
+    "position": "MLB",
+    "plays": 33,
+    "composite": 46.9,
+    "composite_percentile": 11.11111111111111,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 54.0,
+        "n": 8,
+        "reliability": "medium",
+        "percentile": 77.77777777777777
+      },
+      "reaction_time": {
+        "score": 52.3,
+        "n": 38,
+        "reliability": "high",
+        "percentile": 55.55555555555556
+      },
+      "assignment_discipline": {
+        "score": 39.4,
+        "n": 14,
+        "reliability": "high",
+        "percentile": 11.11111111111111
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 33.333333333333336
+      },
+      "decision_making": {
+        "score": 40.7,
+        "n": 16,
+        "reliability": "high",
+        "percentile": 11.11111111111111
+      },
+      "adaptability": {
+        "score": 55.4,
+        "n": 4,
+        "reliability": "low",
+        "percentile": 88.88888888888889
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 27.77777777777778
+      }
+    }
+  },
+  {
+    "player_id": "2533062",
+    "name": "Stephon Gilmore",
+    "team": "NE",
+    "position": "CB",
+    "plays": 64,
+    "composite": 43.4,
+    "composite_percentile": 0.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 46.6,
+        "n": 9,
+        "reliability": "medium",
+        "percentile": 14.285714285714286
+      },
+      "reaction_time": {
+        "score": 48.9,
+        "n": 66,
+        "reliability": "high",
+        "percentile": 50.0
+      },
+      "assignment_discipline": {
+        "score": 48.9,
+        "n": 26,
+        "reliability": "high",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 40.8,
+        "n": 10,
+        "reliability": "medium",
+        "percentile": 0.0
+      },
+      "decision_making": {
+        "score": 30.3,
+        "n": 14,
+        "reliability": "high",
+        "percentile": 0.0
+      },
+      "adaptability": {
+        "score": 45.2,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 35.714285714285715
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2539213",
+    "name": "Eric Fisher",
+    "team": "KC",
+    "position": "T",
+    "plays": 64,
+    "composite": 48.0,
+    "composite_percentile": 40.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 47.3,
+        "n": 64,
+        "reliability": "high",
+        "percentile": 40.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "communication": {
+        "score": 51.3,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 65.0
+      }
+    }
+  },
+  {
+    "player_id": "2539265",
+    "name": "Rex Burkhead",
+    "team": "NE",
+    "position": "RB",
+    "plays": 10,
+    "composite": 64.1,
+    "composite_percentile": 100.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 64.1,
+        "n": 13,
+        "reliability": "medium",
+        "percentile": 100.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 14.285714285714286
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2539324",
+    "name": "LaAdrian Waddle",
+    "team": "NE",
+    "position": "T",
+    "plays": 7,
+    "composite": 45.6,
+    "composite_percentile": 20.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 45.6,
+        "n": 7,
+        "reliability": "medium",
+        "percentile": 30.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 40.0
+      }
+    }
+  },
+  {
+    "player_id": "2539663",
+    "name": "Mike Gillislee",
+    "team": "NE",
+    "position": "RB",
+    "plays": 21,
+    "composite": 56.4,
+    "composite_percentile": 57.142857142857146,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 57.4,
+        "n": 21,
+        "reliability": "high",
+        "percentile": 57.142857142857146
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 53.1,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 71.42857142857143
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2540163",
+    "name": "Bennie Logan",
+    "team": "KC",
+    "position": "DT",
+    "plays": 39,
+    "composite": 50.0,
+    "composite_percentile": 45.45454545454545,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.8,
+        "n": 17,
+        "reliability": "high",
+        "percentile": 45.45454545454545
+      },
+      "reaction_time": {
+        "score": 49.8,
+        "n": 47,
+        "reliability": "high",
+        "percentile": 54.54545454545455
+      },
+      "assignment_discipline": {
+        "score": 51.7,
+        "n": 18,
+        "reliability": "high",
+        "percentile": 54.54545454545455
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 49.3,
+        "n": 22,
+        "reliability": "high",
+        "percentile": 45.45454545454545
+      },
+      "adaptability": {
+        "score": 47.1,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 36.36363636363637
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2540258",
+    "name": "Travis Kelce",
+    "team": "KC",
+    "position": "TE",
+    "plays": 63,
+    "composite": 53.2,
+    "composite_percentile": 100.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 55.8,
+        "n": 68,
+        "reliability": "high",
+        "percentile": 75.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 49.4,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 50.0
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2541187",
+    "name": "Demetrius Harris",
+    "team": "KC",
+    "position": "TE",
+    "plays": 24,
+    "composite": 50.3,
+    "composite_percentile": 25.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 50.7,
+        "n": 24,
+        "reliability": "high",
+        "percentile": 25.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 49.7,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 75.0
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2541243",
+    "name": "Duron Harmon",
+    "team": "NE",
+    "position": "FS",
+    "plays": 58,
+    "composite": 50.3,
+    "composite_percentile": 57.142857142857146,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 51.2,
+        "n": 17,
+        "reliability": "high",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 51.8,
+        "n": 63,
+        "reliability": "high",
+        "percentile": 64.28571428571429
+      },
+      "assignment_discipline": {
+        "score": 41.9,
+        "n": 23,
+        "reliability": "high",
+        "percentile": 14.285714285714286
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 42.857142857142854
+      },
+      "decision_making": {
+        "score": 61.3,
+        "n": 6,
+        "reliability": "medium",
+        "percentile": 92.85714285714286
+      },
+      "adaptability": {
+        "score": 43.9,
+        "n": 2,
+        "reliability": "low",
+        "percentile": 21.428571428571427
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2543494",
+    "name": "Dee Ford",
+    "team": "KC",
+    "position": "OLB",
+    "plays": 68,
+    "composite": 48.8,
+    "composite_percentile": 22.22222222222222,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 52.8,
+        "n": 29,
+        "reliability": "high",
+        "percentile": 66.66666666666667
+      },
+      "reaction_time": {
+        "score": 60.8,
+        "n": 74,
+        "reliability": "high",
+        "percentile": 100.0
+      },
+      "assignment_discipline": {
+        "score": 54.8,
+        "n": 35,
+        "reliability": "high",
+        "percentile": 66.66666666666667
+      },
+      "situational_awareness": {
+        "score": 62.5,
+        "n": 2,
+        "reliability": "low",
+        "percentile": 94.44444444444444
+      },
+      "decision_making": {
+        "score": 39.8,
+        "n": 31,
+        "reliability": "high",
+        "percentile": 0.0
+      },
+      "adaptability": {
+        "score": 23.9,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 0.0
+      },
+      "communication": {
+        "score": 55.9,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 77.77777777777777
+      }
+    }
+  },
+  {
+    "player_id": "2543498",
+    "name": "Brandin Cooks",
+    "team": "NE",
+    "position": "WR",
+    "plays": 61,
+    "composite": 56.6,
+    "composite_percentile": 75.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 57.0,
+        "n": 66,
+        "reliability": "high",
+        "percentile": 75.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 55.9,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 87.5
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2543563",
+    "name": "Kevin Pierre-Louis",
+    "team": "KC",
+    "position": "ILB",
+    "plays": 2,
+    "composite": 41.7,
+    "composite_percentile": 0.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 38.888888888888886
+      },
+      "reaction_time": {
+        "score": 29.3,
+        "n": 4,
+        "reliability": "low",
+        "percentile": 0.0
+      },
+      "assignment_discipline": {
+        "score": 54.3,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 55.55555555555556
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 33.333333333333336
+      },
+      "decision_making": {
+        "score": 47.2,
+        "n": 2,
+        "reliability": "low",
+        "percentile": 22.22222222222222
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 44.44444444444444
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 27.77777777777778
+      }
+    }
+  },
+  {
+    "player_id": "2543637",
+    "name": "Terrance Mitchell",
+    "team": "KC",
+    "position": "CB",
+    "plays": 68,
+    "composite": 57.0,
+    "composite_percentile": 100.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 48.8,
+        "n": 9,
+        "reliability": "medium",
+        "percentile": 28.571428571428573
+      },
+      "reaction_time": {
+        "score": 57.7,
+        "n": 79,
+        "reliability": "high",
+        "percentile": 92.85714285714286
+      },
+      "assignment_discipline": {
+        "score": 64.3,
+        "n": 30,
+        "reliability": "high",
+        "percentile": 100.0
+      },
+      "situational_awareness": {
+        "score": 57.5,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 100.0
+      },
+      "decision_making": {
+        "score": 52.5,
+        "n": 20,
+        "reliability": "high",
+        "percentile": 64.28571428571429
+      },
+      "adaptability": {
+        "score": 62.4,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 100.0
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 5,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2543638",
+    "name": "De'Anthony Thomas",
+    "team": "KC",
+    "position": "WR",
+    "plays": 8,
+    "composite": 53.1,
+    "composite_percentile": 50.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 53.1,
+        "n": 9,
+        "reliability": "medium",
+        "percentile": 37.5
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 43.75
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2543699",
+    "name": "Kyle Van Noy",
+    "team": "NE",
+    "position": "OLB",
+    "plays": 64,
+    "composite": 49.0,
+    "composite_percentile": 33.333333333333336,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 32.8,
+        "n": 10,
+        "reliability": "medium",
+        "percentile": 0.0
+      },
+      "reaction_time": {
+        "score": 44.8,
+        "n": 74,
+        "reliability": "high",
+        "percentile": 22.22222222222222
+      },
+      "assignment_discipline": {
+        "score": 55.5,
+        "n": 19,
+        "reliability": "high",
+        "percentile": 77.77777777777777
+      },
+      "situational_awareness": {
+        "score": 54.5,
+        "n": 2,
+        "reliability": "low",
+        "percentile": 66.66666666666667
+      },
+      "decision_making": {
+        "score": 51.2,
+        "n": 34,
+        "reliability": "high",
+        "percentile": 66.66666666666667
+      },
+      "adaptability": {
+        "score": 55.0,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 77.77777777777777
+      },
+      "communication": {
+        "score": 55.9,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 77.77777777777777
+      }
+    }
+  },
+  {
+    "player_id": "2543773",
+    "name": "James White",
+    "team": "NE",
+    "position": "RB",
+    "plays": 39,
+    "composite": 51.4,
+    "composite_percentile": 42.857142857142854,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 47.7,
+        "n": 41,
+        "reliability": "high",
+        "percentile": 28.571428571428573
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 57.2,
+        "n": 4,
+        "reliability": "low",
+        "percentile": 85.71428571428571
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2543816",
+    "name": "Laurent Duvernay-Tardif",
+    "team": "KC",
+    "position": "G",
+    "plays": 64,
+    "composite": 53.4,
+    "composite_percentile": 70.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 53.8,
+        "n": 64,
+        "reliability": "high",
+        "percentile": 70.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "communication": {
+        "score": 51.3,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 65.0
+      }
+    }
+  },
+  {
+    "player_id": "2543851",
+    "name": "Phillip Gaines",
+    "team": "KC",
+    "position": "CB",
+    "plays": 48,
+    "composite": 52.6,
+    "composite_percentile": 85.71428571428571,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 56.9,
+        "n": 11,
+        "reliability": "medium",
+        "percentile": 85.71428571428571
+      },
+      "reaction_time": {
+        "score": 60.1,
+        "n": 53,
+        "reliability": "high",
+        "percentile": 100.0
+      },
+      "assignment_discipline": {
+        "score": 58.1,
+        "n": 24,
+        "reliability": "high",
+        "percentile": 85.71428571428571
+      },
+      "situational_awareness": {
+        "score": 41.7,
+        "n": 5,
+        "reliability": "low",
+        "percentile": 7.142857142857143
+      },
+      "decision_making": {
+        "score": 47.1,
+        "n": 10,
+        "reliability": "medium",
+        "percentile": 42.857142857142854
+      },
+      "adaptability": {
+        "score": 43.8,
+        "n": 4,
+        "reliability": "low",
+        "percentile": 14.285714285714286
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2543868",
+    "name": "Cassius Marsh",
+    "team": "NE",
+    "position": "DE",
+    "plays": 21,
+    "composite": 44.8,
+    "composite_percentile": 9.090909090909092,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 35.5,
+        "n": 7,
+        "reliability": "medium",
+        "percentile": 9.090909090909092
+      },
+      "reaction_time": {
+        "score": 45.9,
+        "n": 22,
+        "reliability": "high",
+        "percentile": 9.090909090909092
+      },
+      "assignment_discipline": {
+        "score": 50.7,
+        "n": 16,
+        "reliability": "high",
+        "percentile": 45.45454545454545
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 45.3,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 18.181818181818183
+      },
+      "adaptability": {
+        "score": 38.9,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 4.545454545454546
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2550257",
+    "name": "Daniel Sorensen",
+    "team": "KC",
+    "position": "SS",
+    "plays": 46,
+    "composite": 46.6,
+    "composite_percentile": 28.571428571428573,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 37.4,
+        "n": 16,
+        "reliability": "high",
+        "percentile": 0.0
+      },
+      "reaction_time": {
+        "score": 49.0,
+        "n": 51,
+        "reliability": "high",
+        "percentile": 57.142857142857146
+      },
+      "assignment_discipline": {
+        "score": 47.8,
+        "n": 24,
+        "reliability": "high",
+        "percentile": 42.857142857142854
+      },
+      "situational_awareness": {
+        "score": 54.3,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 89.28571428571429
+      },
+      "decision_making": {
+        "score": 42.8,
+        "n": 13,
+        "reliability": "high",
+        "percentile": 35.714285714285715
+      },
+      "adaptability": {
+        "score": 57.5,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 85.71428571428571
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 4,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2550268",
+    "name": "Charcandrick West",
+    "team": "KC",
+    "position": "RB",
+    "plays": 22,
+    "composite": 40.1,
+    "composite_percentile": 0.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 34.2,
+        "n": 23,
+        "reliability": "high",
+        "percentile": 0.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 60.4,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 100.0
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2550272",
+    "name": "Albert Wilson",
+    "team": "KC",
+    "position": "WR",
+    "plays": 37,
+    "composite": 47.5,
+    "composite_percentile": 25.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 44.8,
+        "n": 39,
+        "reliability": "high",
+        "percentile": 25.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 53.8,
+        "n": 2,
+        "reliability": "low",
+        "percentile": 75.0
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2550606",
+    "name": "Bryan Witzmann",
+    "team": "KC",
+    "position": "G",
+    "plays": 64,
+    "composite": 41.9,
+    "composite_percentile": 0.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 40.8,
+        "n": 64,
+        "reliability": "high",
+        "percentile": 0.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "communication": {
+        "score": 46.6,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 0.0
+      }
+    }
+  },
+  {
+    "player_id": "2550613",
+    "name": "Malcolm Butler",
+    "team": "NE",
+    "position": "CB",
+    "plays": 64,
+    "composite": 49.4,
+    "composite_percentile": 42.857142857142854,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 57.1,
+        "n": 10,
+        "reliability": "medium",
+        "percentile": 92.85714285714286
+      },
+      "reaction_time": {
+        "score": 52.9,
+        "n": 70,
+        "reliability": "high",
+        "percentile": 71.42857142857143
+      },
+      "assignment_discipline": {
+        "score": 51.5,
+        "n": 25,
+        "reliability": "high",
+        "percentile": 71.42857142857143
+      },
+      "situational_awareness": {
+        "score": 54.3,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 89.28571428571429
+      },
+      "decision_making": {
+        "score": 41.4,
+        "n": 16,
+        "reliability": "high",
+        "percentile": 7.142857142857143
+      },
+      "adaptability": {
+        "score": 44.4,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 28.571428571428573
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2552255",
+    "name": "Eric Rowe",
+    "team": "NE",
+    "position": "CB",
+    "plays": 34,
+    "composite": 50.6,
+    "composite_percentile": 64.28571428571429,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 57.6,
+        "n": 4,
+        "reliability": "low",
+        "percentile": 100.0
+      },
+      "reaction_time": {
+        "score": 39.0,
+        "n": 43,
+        "reliability": "high",
+        "percentile": 0.0
+      },
+      "assignment_discipline": {
+        "score": 58.3,
+        "n": 16,
+        "reliability": "high",
+        "percentile": 92.85714285714286
+      },
+      "situational_awareness": {
+        "score": 52.1,
+        "n": 7,
+        "reliability": "low",
+        "percentile": 71.42857142857143
+      },
+      "decision_making": {
+        "score": 52.1,
+        "n": 15,
+        "reliability": "high",
+        "percentile": 57.142857142857146
+      },
+      "adaptability": {
+        "score": 42.7,
+        "n": 2,
+        "reliability": "low",
+        "percentile": 7.142857142857143
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2552278",
+    "name": "Trey Flowers",
+    "team": "NE",
+    "position": "DE",
+    "plays": 64,
+    "composite": 48.7,
+    "composite_percentile": 27.272727272727273,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 39.2,
+        "n": 14,
+        "reliability": "medium",
+        "percentile": 18.181818181818183
+      },
+      "reaction_time": {
+        "score": 46.2,
+        "n": 73,
+        "reliability": "high",
+        "percentile": 18.181818181818183
+      },
+      "assignment_discipline": {
+        "score": 50.5,
+        "n": 35,
+        "reliability": "high",
+        "percentile": 36.36363636363637
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 52.0,
+        "n": 23,
+        "reliability": "high",
+        "percentile": 63.63636363636363
+      },
+      "adaptability": {
+        "score": 55.0,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 72.72727272727273
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2552320",
+    "name": "Ramik Wilson",
+    "team": "KC",
+    "position": "ILB",
+    "plays": 23,
+    "composite": 52.2,
+    "composite_percentile": 77.77777777777777,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 38.888888888888886
+      },
+      "reaction_time": {
+        "score": 49.5,
+        "n": 28,
+        "reliability": "high",
+        "percentile": 33.333333333333336
+      },
+      "assignment_discipline": {
+        "score": 56.6,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 88.88888888888889
+      },
+      "situational_awareness": {
+        "score": 62.5,
+        "n": 2,
+        "reliability": "low",
+        "percentile": 94.44444444444444
+      },
+      "decision_making": {
+        "score": 48.6,
+        "n": 16,
+        "reliability": "high",
+        "percentile": 44.44444444444444
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 44.44444444444444
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 27.77777777777778
+      }
+    }
+  },
+  {
+    "player_id": "2552392",
+    "name": "Jordan Richards",
+    "team": "NE",
+    "position": "SS",
+    "plays": 39,
+    "composite": 47.0,
+    "composite_percentile": 35.714285714285715,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 56.1,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 78.57142857142857
+      },
+      "reaction_time": {
+        "score": 56.5,
+        "n": 45,
+        "reliability": "high",
+        "percentile": 85.71428571428571
+      },
+      "assignment_discipline": {
+        "score": 33.8,
+        "n": 17,
+        "reliability": "high",
+        "percentile": 0.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 42.857142857142854
+      },
+      "decision_making": {
+        "score": 53.6,
+        "n": 21,
+        "reliability": "high",
+        "percentile": 71.42857142857143
+      },
+      "adaptability": {
+        "score": 39.2,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 0.0
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2552424",
+    "name": "Phillip Dorsett",
+    "team": "NE",
+    "position": "WR",
+    "plays": 18,
+    "composite": 52.9,
+    "composite_percentile": 37.5,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 53.8,
+        "n": 18,
+        "reliability": "high",
+        "percentile": 50.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 51.0,
+        "n": 2,
+        "reliability": "low",
+        "percentile": 62.5
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2552483",
+    "name": "Malcom Brown",
+    "team": "NE",
+    "position": "DT",
+    "plays": 45,
+    "composite": 50.5,
+    "composite_percentile": 54.54545454545455,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 54.2,
+        "n": 14,
+        "reliability": "medium",
+        "percentile": 54.54545454545455
+      },
+      "reaction_time": {
+        "score": 48.2,
+        "n": 56,
+        "reliability": "high",
+        "percentile": 27.272727272727273
+      },
+      "assignment_discipline": {
+        "score": 46.1,
+        "n": 22,
+        "reliability": "high",
+        "percentile": 9.090909090909092
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 51.7,
+        "n": 20,
+        "reliability": "high",
+        "percentile": 54.54545454545455
+      },
+      "adaptability": {
+        "score": 56.1,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 90.9090909090909
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2552488",
+    "name": "Marcus Peters",
+    "team": "KC",
+    "position": "CB",
+    "plays": 74,
+    "composite": 46.3,
+    "composite_percentile": 21.428571428571427,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 46.1,
+        "n": 21,
+        "reliability": "high",
+        "percentile": 7.142857142857143
+      },
+      "reaction_time": {
+        "score": 44.6,
+        "n": 76,
+        "reliability": "high",
+        "percentile": 21.428571428571427
+      },
+      "assignment_discipline": {
+        "score": 40.5,
+        "n": 31,
+        "reliability": "high",
+        "percentile": 7.142857142857143
+      },
+      "situational_awareness": {
+        "score": 53.8,
+        "n": 8,
+        "reliability": "low",
+        "percentile": 78.57142857142857
+      },
+      "decision_making": {
+        "score": 42.8,
+        "n": 15,
+        "reliability": "high",
+        "percentile": 28.571428571428573
+      },
+      "adaptability": {
+        "score": 57.1,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 78.57142857142857
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 4,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2552563",
+    "name": "Shaq Mason",
+    "team": "NE",
+    "position": "G",
+    "plays": 74,
+    "composite": 42.9,
+    "composite_percentile": 10.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 41.1,
+        "n": 74,
+        "reliability": "high",
+        "percentile": 10.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "communication": {
+        "score": 46.9,
+        "n": 10,
+        "reliability": "low",
+        "percentile": 15.0
+      }
+    }
+  },
+  {
+    "player_id": "2552652",
+    "name": "Chris Conley",
+    "team": "KC",
+    "position": "WR",
+    "plays": 60,
+    "composite": 45.9,
+    "composite_percentile": 12.5,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 44.5,
+        "n": 63,
+        "reliability": "high",
+        "percentile": 12.5
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 48.1,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 12.5
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2552668",
+    "name": "Mitch Morse",
+    "team": "KC",
+    "position": "C",
+    "plays": 64,
+    "composite": 51.4,
+    "composite_percentile": 60.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 51.4,
+        "n": 64,
+        "reliability": "high",
+        "percentile": 60.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "communication": {
+        "score": 51.3,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 65.0
+      }
+    }
+  },
+  {
+    "player_id": "2552674",
+    "name": "Rakeem Nunez-Roches",
+    "team": "KC",
+    "position": "DT",
+    "plays": 27,
+    "composite": 51.6,
+    "composite_percentile": 63.63636363636363,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 57.5,
+        "n": 9,
+        "reliability": "medium",
+        "percentile": 90.9090909090909
+      },
+      "reaction_time": {
+        "score": 59.1,
+        "n": 32,
+        "reliability": "high",
+        "percentile": 90.9090909090909
+      },
+      "assignment_discipline": {
+        "score": 34.3,
+        "n": 13,
+        "reliability": "high",
+        "percentile": 0.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 57.1,
+        "n": 15,
+        "reliability": "high",
+        "percentile": 72.72727272727273
+      },
+      "adaptability": {
+        "score": 55.3,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 81.81818181818181
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2553632",
+    "name": "David Andrews",
+    "team": "NE",
+    "position": "C",
+    "plays": 74,
+    "composite": 49.9,
+    "composite_percentile": 50.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 51.2,
+        "n": 74,
+        "reliability": "high",
+        "percentile": 50.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "communication": {
+        "score": 46.9,
+        "n": 10,
+        "reliability": "low",
+        "percentile": 15.0
+      }
+    }
+  },
+  {
+    "player_id": "2554630",
+    "name": "Ross Travis",
+    "team": "KC",
+    "position": "TE",
+    "plays": 7,
+    "composite": 47.8,
+    "composite_percentile": 0.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 43.7,
+        "n": 8,
+        "reliability": "medium",
+        "percentile": 0.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 53.4,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 100.0
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2555173",
+    "name": "Eric Murray",
+    "team": "KC",
+    "position": "FS",
+    "plays": 12,
+    "composite": 51.5,
+    "composite_percentile": 78.57142857142857,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 48.5,
+        "n": 2,
+        "reliability": "low",
+        "percentile": 21.428571428571427
+      },
+      "reaction_time": {
+        "score": 47.2,
+        "n": 13,
+        "reliability": "medium",
+        "percentile": 35.714285714285715
+      },
+      "assignment_discipline": {
+        "score": 44.6,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 21.428571428571427
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 42.857142857142854
+      },
+      "decision_making": {
+        "score": 60.7,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 85.71428571428571
+      },
+      "adaptability": {
+        "score": 62.2,
+        "n": 2,
+        "reliability": "low",
+        "percentile": 92.85714285714286
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 2,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2555281",
+    "name": "Joe Thuney",
+    "team": "NE",
+    "position": "G",
+    "plays": 74,
+    "composite": 45.9,
+    "composite_percentile": 30.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 44.1,
+        "n": 74,
+        "reliability": "high",
+        "percentile": 20.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "communication": {
+        "score": 49.8,
+        "n": 10,
+        "reliability": "low",
+        "percentile": 30.0
+      }
+    }
+  },
+  {
+    "player_id": "2555478",
+    "name": "Demarcus Robinson",
+    "team": "KC",
+    "position": "WR",
+    "plays": 4,
+    "composite": 44.3,
+    "composite_percentile": 0.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 44.3,
+        "n": 4,
+        "reliability": "low",
+        "percentile": 0.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 43.75
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2556119",
+    "name": "Elandon Roberts",
+    "team": "NE",
+    "position": "MLB",
+    "plays": 9,
+    "composite": 52.6,
+    "composite_percentile": 88.88888888888889,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 38.888888888888886
+      },
+      "reaction_time": {
+        "score": 55.0,
+        "n": 10,
+        "reliability": "medium",
+        "percentile": 77.77777777777777
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 38.888888888888886
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 33.333333333333336
+      },
+      "decision_making": {
+        "score": 50.5,
+        "n": 6,
+        "reliability": "medium",
+        "percentile": 55.55555555555556
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 44.44444444444444
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 27.77777777777778
+      }
+    }
+  },
+  {
+    "player_id": "2556214",
+    "name": "Tyreek Hill",
+    "team": "KC",
+    "position": "WR",
+    "plays": 48,
+    "composite": 59.2,
+    "composite_percentile": 87.5,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 57.6,
+        "n": 54,
+        "reliability": "high",
+        "percentile": 87.5
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 62.3,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 100.0
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2556369",
+    "name": "Chris Jones",
+    "team": "KC",
+    "position": "DE",
+    "plays": 43,
+    "composite": 53.2,
+    "composite_percentile": 72.72727272727273,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 55.1,
+        "n": 16,
+        "reliability": "high",
+        "percentile": 63.63636363636363
+      },
+      "reaction_time": {
+        "score": 56.9,
+        "n": 45,
+        "reliability": "high",
+        "percentile": 81.81818181818181
+      },
+      "assignment_discipline": {
+        "score": 56.0,
+        "n": 18,
+        "reliability": "high",
+        "percentile": 90.9090909090909
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 48.3,
+        "n": 21,
+        "reliability": "high",
+        "percentile": 27.272727272727273
+      },
+      "adaptability": {
+        "score": 42.8,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 18.181818181818183
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2556571",
+    "name": "Jonathan Jones",
+    "team": "NE",
+    "position": "CB",
+    "plays": 3,
+    "composite": 45.6,
+    "composite_percentile": 14.285714285714286,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 54.0,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 64.28571428571429
+      },
+      "reaction_time": {
+        "score": 43.3,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 7.142857142857143
+      },
+      "assignment_discipline": {
+        "score": 47.2,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 35.714285714285715
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 42.857142857142854
+      },
+      "decision_making": {
+        "score": 41.7,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 21.428571428571427
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 64.28571428571429
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2557917",
+    "name": "Kareem Hunt",
+    "team": "KC",
+    "position": "RB",
+    "plays": 36,
+    "composite": 58.1,
+    "composite_percentile": 71.42857142857143,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 62.4,
+        "n": 40,
+        "reliability": "high",
+        "percentile": 71.42857142857143
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 50.3,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 42.857142857142854
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2558000",
+    "name": "Deatrich Wise",
+    "team": "NE",
+    "position": "DE",
+    "plays": 16,
+    "composite": 54.6,
+    "composite_percentile": 81.81818181818181,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 56.0,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 72.72727272727273
+      },
+      "reaction_time": {
+        "score": 53.9,
+        "n": 19,
+        "reliability": "high",
+        "percentile": 72.72727272727273
+      },
+      "assignment_discipline": {
+        "score": 53.1,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 72.72727272727273
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 61.0,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 90.9090909090909
+      },
+      "adaptability": {
+        "score": 38.9,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 4.545454545454546
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2558924",
+    "name": "Adam Butler",
+    "team": "NE",
+    "position": "DT",
+    "plays": 19,
+    "composite": 58.8,
+    "composite_percentile": 100.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 60.1,
+        "n": 10,
+        "reliability": "medium",
+        "percentile": 100.0
+      },
+      "reaction_time": {
+        "score": 59.3,
+        "n": 20,
+        "reliability": "high",
+        "percentile": 100.0
+      },
+      "assignment_discipline": {
+        "score": 60.2,
+        "n": 10,
+        "reliability": "medium",
+        "percentile": 100.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 57.6,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 81.81818181818181
+      },
+      "adaptability": {
+        "score": 51.4,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 63.63636363636363
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "2649",
+    "name": "Danny Amendola",
+    "team": "NE",
+    "position": "WR",
+    "plays": 27,
+    "composite": 60.1,
+    "composite_percentile": 100.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 63.9,
+        "n": 32,
+        "reliability": "high",
+        "percentile": 100.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 46.9,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 0.0
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "494287",
+    "name": "Devin McCourty",
+    "team": "NE",
+    "position": "FS",
+    "plays": 63,
+    "composite": 51.2,
+    "composite_percentile": 71.42857142857143,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 49.0,
+        "n": 9,
+        "reliability": "medium",
+        "percentile": 35.714285714285715
+      },
+      "reaction_time": {
+        "score": 44.3,
+        "n": 75,
+        "reliability": "high",
+        "percentile": 14.285714285714286
+      },
+      "assignment_discipline": {
+        "score": 51.2,
+        "n": 23,
+        "reliability": "high",
+        "percentile": 64.28571428571429
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 42.857142857142854
+      },
+      "decision_making": {
+        "score": 59.4,
+        "n": 26,
+        "reliability": "high",
+        "percentile": 78.57142857142857
+      },
+      "adaptability": {
+        "score": 49.6,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 57.142857142857146
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 1,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "496723",
+    "name": "Eric Berry",
+    "team": "KC",
+    "position": "SS",
+    "plays": 63,
+    "composite": 55.7,
+    "composite_percentile": 92.85714285714286,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.8,
+        "n": 10,
+        "reliability": "medium",
+        "percentile": 42.857142857142854
+      },
+      "reaction_time": {
+        "score": 52.9,
+        "n": 75,
+        "reliability": "high",
+        "percentile": 78.57142857142857
+      },
+      "assignment_discipline": {
+        "score": 55.7,
+        "n": 26,
+        "reliability": "high",
+        "percentile": 78.57142857142857
+      },
+      "situational_awareness": {
+        "score": 49.0,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 14.285714285714286
+      },
+      "decision_making": {
+        "score": 64.2,
+        "n": 25,
+        "reliability": "high",
+        "percentile": 100.0
+      },
+      "adaptability": {
+        "score": 57.0,
+        "n": 3,
+        "reliability": "low",
+        "percentile": 71.42857142857143
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 4,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "497240",
+    "name": "Rob Gronkowski",
+    "team": "NE",
+    "position": "TE",
+    "plays": 71,
+    "composite": 50.7,
+    "composite_percentile": 50.0,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "reaction_time": {
+        "score": 57.0,
+        "n": 73,
+        "reliability": "high",
+        "percentile": 100.0
+      },
+      "assignment_discipline": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "adaptability": {
+        "score": 41.0,
+        "n": 5,
+        "reliability": "medium",
+        "percentile": 0.0
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "71251",
+    "name": "Patrick Chung",
+    "team": "NE",
+    "position": "SS",
+    "plays": 41,
+    "composite": 45.4,
+    "composite_percentile": 7.142857142857143,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 51.6,
+        "n": 5,
+        "reliability": "low",
+        "percentile": 57.142857142857146
+      },
+      "reaction_time": {
+        "score": 45.0,
+        "n": 48,
+        "reliability": "high",
+        "percentile": 28.571428571428573
+      },
+      "assignment_discipline": {
+        "score": 46.3,
+        "n": 13,
+        "reliability": "high",
+        "percentile": 28.571428571428573
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 42.857142857142854
+      },
+      "decision_making": {
+        "score": 41.6,
+        "n": 23,
+        "reliability": "high",
+        "percentile": 14.285714285714286
+      },
+      "adaptability": {
+        "score": 46.1,
+        "n": 4,
+        "reliability": "low",
+        "percentile": 42.857142857142854
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  },
+  {
+    "player_id": "79611",
+    "name": "Roy Miller",
+    "team": "KC",
+    "position": "NT",
+    "plays": 11,
+    "composite": 55.9,
+    "composite_percentile": 90.9090909090909,
+    "grades": {
+      "pre_snap_recognition": {
+        "score": 57.2,
+        "n": 2,
+        "reliability": "low",
+        "percentile": 81.81818181818181
+      },
+      "reaction_time": {
+        "score": 49.4,
+        "n": 13,
+        "reliability": "medium",
+        "percentile": 45.45454545454545
+      },
+      "assignment_discipline": {
+        "score": 54.4,
+        "n": 2,
+        "reliability": "low",
+        "percentile": 81.81818181818181
+      },
+      "situational_awareness": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      },
+      "decision_making": {
+        "score": 61.5,
+        "n": 9,
+        "reliability": "medium",
+        "percentile": 100.0
+      },
+      "adaptability": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 54.54545454545455
+      },
+      "communication": {
+        "score": 50.0,
+        "n": 0,
+        "reliability": "low",
+        "percentile": 50.0
+      }
+    }
+  }
+]
