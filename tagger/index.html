@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Film room tagger</title>
+<meta name="claude:search" content="A film-room tagging tool that replays NFL pass plays from player tracking data on a top-down field. A coach scrubs through each snap, then confirms or corrects the defensive call: coverage, each defender's man or zone job, rushers, pressure and scramble frames, and communication cues. Similar to a video breakdown or play-charting app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#0f1512);--panel:light-dark(#f2f5f2,#18211c);--ink:light-dark(#101814,#e9efe9);
+ --mute:light-dark(#5b665f,#9aa69e);--line:light-dark(#d9e0da,#2a352e);--turf:#2c6e37;--turf2:#2a6734;
+ --hl:#ffd400;--ok:light-dark(#0a7a32,#3cc36b);--warn:light-dark(#9a6200,#e2a93b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;line-height:1.05;margin:0}
+h1{font-size:clamp(28px,4vw,40px)}h2{font-size:22px}
+button,select,input,textarea{font:inherit;font-size:16px;color:var(--ink)}
+button{min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);cursor:pointer}
+button.pri{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,.pl:focus-visible{outline:3px solid var(--hl);outline-offset:1px}
+select,input[type=number],textarea{min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:0 8px}
+textarea{padding:8px;width:100%;min-height:64px}
+header{display:flex;flex-wrap:wrap;align-items:end;gap:12px 24px;padding:16px clamp(16px,3vw,28px) 12px;border-bottom:1px solid var(--line)}
+header .sub{color:var(--mute)}
+.prog{flex:1 1 260px;display:grid;gap:4px;font-size:14px;color:var(--mute)}
+.bar{height:10px;border-radius:5px;background:var(--panel);overflow:hidden}.bar i{display:block;height:100%;background:var(--ok)}
+.hdrbtn{display:flex;gap:8px;flex-wrap:wrap}
+main{display:grid;grid-template-columns:230px minmax(0,1fr) 380px;gap:0;min-height:calc(100vh - 100px)}
+#list{border-right:1px solid var(--line);overflow:auto;max-height:calc(100vh - 100px)}
+.pl{display:grid;grid-template-columns:12px 1fr;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);cursor:pointer;font-size:14px}
+.pl[aria-current=true]{background:var(--panel)}.pl b{font-weight:600}.pl small{color:var(--mute);display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dot{width:10px;height:10px;border-radius:50%;margin-top:5px;border:2px solid var(--mute)}
+.dot.edited{border-color:var(--warn);background:var(--warn)}.dot.confirmed{border-color:var(--ok);background:var(--ok)}
+#stage{padding:14px clamp(12px,2vw,20px);display:grid;gap:10px;align-content:start}
+#desc{font-size:17px;font-weight:500}
+#field{width:100%;height:auto;max-height:64vh;display:block;margin:0 auto;border-radius:10px;background:var(--turf);touch-action:manipulation;user-select:none}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#scrub{flex:1 1 200px;accent-color:var(--hl);min-height:44px}
+#fr{font-variant-numeric:tabular-nums;color:var(--mute);font-size:14px;min-width:120px}
+.ticks{position:relative;height:40px;font-size:13px;color:var(--mute)}
+.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap;cursor:pointer}
+.legend{font-size:14px;color:var(--mute)}
+#panel{border-left:1px solid var(--line);padding:14px 16px 40px;display:grid;gap:16px;align-content:start;overflow:auto;max-height:calc(100vh - 100px)}
+.badge{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px solid currentColor}
+.badge.draft{color:var(--mute)}.badge.edited{color:var(--warn)}.badge.confirmed{color:var(--ok)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.lbl{font-size:14px;color:var(--mute);display:block;margin-bottom:4px}
+.hint{font-size:14px;color:var(--mute)}
+.def{border:1px solid var(--line);border-radius:10px;padding:8px 10px;display:grid;gap:6px}
+.def[aria-selected=true]{border-color:var(--hl);box-shadow:0 0 0 2px var(--hl) inset}
+.def .who{display:flex;justify-content:space-between;gap:8px;cursor:pointer;font-weight:600}
+.def .who small{color:var(--mute);font-weight:400}
+.def select{flex:1 1 120px}
+.arm{background:var(--hl);color:#101814;border-color:var(--hl)}
+#toast{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-size:14px;display:none;z-index:9}
+#save{font-size:13px;color:var(--mute)}
+#mobsel{display:none}
+@media(max-width:1100px){main{grid-template-columns:minmax(0,1fr) 360px}#list{display:none}#mobsel{display:block}}
+@media(max-width:780px){main{grid-template-columns:minmax(0,1fr)}#panel{border-left:0;border-top:1px solid var(--line);max-height:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+ <div><h1>Film room tagger</h1><div class="sub" id="sub">Loading plays…</div></div>
+ <div class="prog"><span id="progtxt">0 of 0 plays confirmed</span><div class="bar"><i id="progbar" style="width:0"></i></div><span id="save">Connecting storage…</span></div>
+ <div class="hdrbtn"><button id="copy">Copy tags JSON</button><button id="dl" hidden>Download tags</button></div>
+</header>
+<main>
+ <nav id="list" aria-label="Plays"></nav>
+ <section id="stage">
+  <select id="mobsel" aria-label="Play"></select>
+  <div id="desc"></div>
+  <svg id="field" role="img" aria-label="Top-down replay of the play"></svg>
+  <div class="ticks" id="ticks"></div>
+  <div class="ctl">
+   <button id="play" aria-label="Play">Play</button>
+   <button id="back" aria-label="Back one frame">‹</button>
+   <input id="scrub" type="range" min="0" max="0" value="0" aria-label="Frame">
+   <button id="fwd" aria-label="Forward one frame">›</button>
+   <select id="speed" aria-label="Speed"><option value="0.5">½×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+   <span id="fr"></span>
+  </div>
+  <div class="legend">Offense drives up the screen; blue line = line of scrimmage. Click a defender to edit him; with a zone defender selected, click the field to place his landmark. Keys: space play/pause, ← → step, N next play.</div>
+ </section>
+ <aside id="panel" aria-label="Tags"></aside>
+</main>
+<div id="toast" role="status"></div>
+<script>
+{
+const TEAM={NE:'#0c2340',KC:'#e31837'};
+const COVERS=['Unknown','Cover 0','Cover 1','Cover 2','Cover 2 Man','Cover 3','Cover 4 (Quarters)','Cover 6','Other man','Other zone'];
+const MANC=new Set(['Cover 0','Cover 1','Cover 2 Man','Other man']);
+const KINDS=['man','zone','rush','gap','unknown'];
+const ORDER={DE:0,DT:0,NT:0,DL:0,OLB:1,ILB:1,MLB:1,LB:1,CB:2,FS:3,SS:3,S:3,DB:2};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+let DATA=null,cur=0,frame=0,playing=false,timer=null,sel=null,arming=false;
+const tags={};            // play id -> saved tag
+let db=null,dl=null,store='local';
+const saving={};          // play id -> {busy,pending}
+
+function toast(m){const t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(toast.h);toast.h=setTimeout(()=>t.style.display='none',2200)}
+function lsGet(){try{return JSON.parse(localStorage.getItem('fiq-tags')||'{}')}catch(e){return {}}}
+function lsSet(){try{localStorage.setItem('fiq-tags',JSON.stringify(tags))}catch(e){}}
+
+function draftOf(p){
+ const d=p.draft,mz=d.man_zone;
+ return {status:'draft',f0:p.f0,coverage:'Unknown',man_zone:mz==='man'||mz==='zone'?mz:'unknown',
+  events:Object.assign({},d.events),assignments:JSON.parse(JSON.stringify(d.assignments)),
+  comms:[],comms_tagged:false,note:''};
+}
+function tagOf(p){return tags[p.id]||draftOf(p)}
+function edit(fn){
+ const p=DATA.plays[cur];const t=JSON.parse(JSON.stringify(tagOf(p)));
+ fn(t);if(t.status!=='confirmed')t.status='edited';t.updatedAt=Date.now();
+ tags[p.id]=t;persist(p.id);renderPanel();renderList();draw();
+}
+function persist(id){
+ lsSet();
+ if(!db){$('save').textContent='Saved in this browser only';return}
+ const s=saving[id]||(saving[id]={busy:false,pending:false});
+ if(s.busy){s.pending=true;return}
+ s.busy=true;$('save').textContent='Saving…';
+ db.doc('tags/'+id).set(tags[id]).then(()=>{$('save').textContent='All changes saved'}).catch(e=>{
+  $('save').textContent='Not saved to the shared store ('+(e&&e.message||'error')+'): kept in this browser';
+ }).finally(()=>{s.busy=false;if(s.pending){s.pending=false;persist(id)}});
+}
+
+// ---------- field ----------
+let VB=null;
+function geom(p){
+ let lo=1e9,hi=-1e9;
+ for(const pl of Object.values(p.players))for(let i=0;i<pl.xy.length;i+=2){lo=Math.min(lo,pl.xy[i]);hi=Math.max(hi,pl.xy[i])}
+ lo=Math.max(0,Math.floor(lo/10)-4);hi=Math.min(120,Math.ceil(hi/10)+4);
+ if(hi-lo<30){const m=(hi+lo)/2;lo=Math.max(0,m-15);hi=Math.min(120,lo+30)}
+ return {x0:lo,x1:hi,w:hi-lo,h:53.3};
+}
+function S(x,y){return [53.3-y,VB.x1-x]}            // field (x,y) -> screen
+function pos(pl,f){return S(pl.xy[2*f]/10,pl.xy[2*f+1]/10)}
+function drawStatic(p){
+ const g=VB,s=$('field');
+s.setAttribute('viewBox',`0 0 53.3 ${g.w}`);
+ let h=`<rect x="0" y="0" width="53.3" height="${g.w}" fill="var(--turf)"/>`;
+ for(let x=Math.ceil(g.x0/5)*5;x<=g.x1;x+=5){const sy=g.x1-x;
+  if(x<10||x>110){h+=`<rect x="0" y="${x>110?sy:sy-5}" width="53.3" height="5" fill="var(--turf2)"/>`;continue}
+  h+=`<line x1="0" x2="53.3" y1="${sy}" y2="${sy}" stroke="#fff" stroke-opacity=".55" stroke-width="${x%10?0.12:0.22}"/>`;
+  if(x%10===0&&x>10&&x<110){const yd=Math.min(x-10,110-x);
+   h+=`<text x="4" y="${sy+0.9}" fill="#fff" fill-opacity=".7" font-size="2.6" text-anchor="middle" font-family="Barlow Condensed">${yd}</text><text x="49.3" y="${sy+0.9}" fill="#fff" fill-opacity=".7" font-size="2.6" text-anchor="middle" font-family="Barlow Condensed">${yd}</text>`}
+  for(const hy of [23.36,29.96])h+=`<line y1="${sy}" y2="${sy}" x1="${53.3-hy-0.4}" x2="${53.3-hy+0.4}" stroke="#fff" stroke-opacity=".5" stroke-width=".15"/>`;
+ }
+ const sn=p.events.snap;
+ if(sn!=null&&p.ball){const by=g.x1-p.ball[2*sn]/10;h+=`<line x1="0" x2="53.3" y1="${by}" y2="${by}" stroke="#4aa3ff" stroke-width=".3"/>`}
+ h+='<g id="marks"></g><g id="dyn"></g>';
+ s.innerHTML=h;
+}
+function draw(){
+ const p=DATA.plays[cur],t=tagOf(p),f=frame;
+ let m='',d='';
+ // assignments of the selected defender (or all, faintly)
+ for(const [pid,a] of Object.entries(t.assignments)){
+  const pl=p.players[pid];if(!pl)continue;const on=pid===sel;
+  if(a.kind==='zone'&&a.landmark){const [lx,ly]=S(a.landmark[0],a.landmark[1]);
+   m+=`<circle cx="${lx}" cy="${ly}" r="${on?5:0.8}" fill="${on?'rgba(255,212,0,.18)':'#fff'}" fill-opacity="${on?1:.5}" stroke="${on?'var(--hl)':'none'}" stroke-width=".25"/>`;
+   if(on)m+=`<path d="M${lx} ${ly-1.2}L${lx+1.2} ${ly}L${lx} ${ly+1.2}L${lx-1.2} ${ly}Z" fill="var(--hl)"/>`}
+  if(a.kind==='man'&&a.target_id&&p.players[a.target_id]){const [ax,ay]=pos(pl,f),[bx,by]=pos(p.players[a.target_id],f);
+   m+=`<line x1="${ax}" y1="${ay}" x2="${bx}" y2="${by}" stroke="${on?'var(--hl)':'#fff'}" stroke-opacity="${on?1:.35}" stroke-width="${on?.35:.18}" stroke-dasharray=".8 .6"/>`}
+ }
+ if(sel&&p.players[sel]){const pl=p.players[sel];let pts=[];for(let i=0;i<=f;i++)pts.push(pos(pl,i).join(','));
+  m+=`<polyline points="${pts.join(' ')}" fill="none" stroke="var(--hl)" stroke-width=".25" stroke-opacity=".8"/>`}
+ for(const [pid,pl] of Object.entries(p.players)){
+  const [x,y]=pos(pl,f),team=pl.t==='O'?p.off:p.def,c=TEAM[team]||(pl.t==='O'?'#1d4ed8':'#b91c1c');
+  const on=pid===sel,tgt=pid===p.target;
+  d+=`<g data-id="${esc(pid)}" style="cursor:pointer">${on?`<circle cx="${x}" cy="${y}" r="1.9" fill="none" stroke="var(--hl)" stroke-width=".45"/>`:''}`+
+   `<circle cx="${x}" cy="${y}" r="1.25" fill="${c}" stroke="${pl.t==='O'?'#fff':'#ffffffaa'}" stroke-width="${tgt?.45:.15}"/>`+
+   `<text x="${x}" y="${y+0.55}" font-size="1.5" fill="#fff" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" pointer-events="none">${esc(pl.j??'')}</text></g>`;
+ }
+ if(p.ball){const [bx,by]=S(p.ball[2*f]/10,p.ball[2*f+1]/10);d+=`<ellipse cx="${bx}" cy="${by}" rx=".7" ry=".45" fill="#8b4a1c" stroke="#fff" stroke-width=".12"/>`}
+ $('marks').innerHTML=m;$('dyn').innerHTML=d;
+ $('scrub').value=f;
+ const evs=Object.entries(p.events).filter(([k,v])=>v===f).map(([k])=>k.replace('_',' '));
+ $('fr').textContent=`Frame ${f+1}/${p.n} · ${((f-(p.events.snap??0))/p.fps).toFixed(1)}s from snap${evs.length?' · '+evs.join(', '):''}`;
+}
+function renderTicks(){
+ const p=DATA.plays[cur],t=tagOf(p),ev=Object.assign({},p.events,t.events);
+ const names={snap:'Snap',pass_forward:'Throw',pass_arrived:'Arrives',pressure:'Pressure',breakdown:'Breakdown',man_in_motion:'Motion',motion_start:'Motion',line_set:'Set',handoff:'Handoff'};
+ $('ticks').innerHTML=Object.entries(ev).filter(([k,v])=>names[k]&&v!=null).map(([k,v])=>
+  [k,v]).sort((a,b)=>a[1]-b[1]).map(([k,v],i,arr)=>{const x=v/(p.n-1)*100;
+  const row=i>0&&x-arr[i-1][1]/(p.n-1)*100<12&&i%2?20:0;
+  return `<span data-f="${+v}" style="left:${Math.min(94,Math.max(5,x)).toFixed(2)}%;top:${row}px">${names[k]}</span>`}).join('');
+}
+// ---------- list ----------
+function status(p){return (tags[p.id]||{}).status||'draft'}
+function renderList(){
+ const ps=DATA.plays;
+ $('list').innerHTML=ps.map((p,i)=>`<div class="pl" tabindex="0" role="button" data-i="${i}" aria-current="${i===cur}"><span class="dot ${status(p)}" title="${status(p)}"></span><span><b>${esc(p.desc.match(/^\(([^)]*)\)/)?.[1]||'')}</b> ${esc(p.off)} pass<small>${esc(p.desc.replace(/^\([^)]*\)\s*/,''))}</small></span></div>`).join('');
+ $('mobsel').innerHTML=ps.map((p,i)=>`<option value="${i}" ${i===cur?'selected':''}>${({confirmed:'✓ ',edited:'• '})[status(p)]||''}${esc(p.desc.slice(0,70))}</option>`).join('');
+ const n=ps.filter(p=>status(p)==='confirmed').length;
+ $('progtxt').textContent=`${n} of ${ps.length} plays confirmed`;$('progbar').style.width=(n/ps.length*100)+'%';
+}
+// ---------- panel ----------
+function lmText(l,p){if(!l)return 'not placed';const sn=p.events.snap,los=p.ball?p.ball[2*(sn??0)]/10:null;
+ const depth=los!=null?Math.round(l[0]-los):null,side=l[1]>35.5?'left':l[1]<17.8?'right':'middle';
+ return `${depth!=null?depth+' yd deep, ':''}${side}`}
+function renderPanel(){
+ const p=DATA.plays[cur],t=tagOf(p),st=t.status||'draft';
+ const elig=p.eligibles.map(id=>p.players[id]).filter(Boolean);
+ const defs=Object.keys(p.players).filter(id=>p.players[id].t==='D').sort((a,b)=>(ORDER[p.players[a].p]??4)-(ORDER[p.players[b].p]??4)||(p.players[a].j??0)-(p.players[b].j??0));
+ const hasMotion=p.events.motion_start!=null||p.events.man_in_motion!=null;
+ const evRow=k=>`<div class="row"><span style="min-width:90px">${k==='pressure'?'Pressure':'Breakdown'}</span><b style="min-width:70px">${t.events[k]!=null?'frame '+(t.events[k]+1):'none'}</b><button data-ev="${k}">Set here</button><button data-evc="${k}">Clear</button></div>`;
+ const d=p.draft;
+ $('panel').innerHTML=`
+ <div><div class="row" style="justify-content:space-between"><h2>Play call</h2><span class="badge ${st}">${{draft:'Draft (auto-inferred)',edited:'Edited',confirmed:'Confirmed'}[st]}</span></div>
+ <div class="hint">Auto-tagger guessed: ${esc(d.man_zone)}${d.shell?', '+esc(d.shell):''}.${p.target?' Target: #'+esc(p.players[p.target]?.j)+' '+esc(p.players[p.target]?.n)+'.':''}</div></div>
+ <div><label class="lbl" for="cov">Coverage</label><select id="cov">${COVERS.map(c=>`<option ${c===t.coverage?'selected':''}>${c}</option>`).join('')}</select>
+  <span class="hint" style="margin-left:8px">${t.man_zone==='unknown'?'man/zone unknown':esc(t.man_zone)}</span></div>
+ <div><span class="lbl">Events</span>${evRow('pressure')}${evRow('breakdown')}</div>
+ <div><span class="lbl">Defenders (${defs.length})</span><div style="display:grid;gap:8px">${defs.map(id=>{
+  const pl=p.players[id],a=t.assignments[id]||{kind:'unknown',motion_rule:'unknown'},on=id===sel;
+  return `<div class="def" aria-selected="${on}" data-def="${esc(id)}">
+   <div class="who" data-pick="${esc(id)}"><span>#${esc(pl.j)} ${esc(pl.n)}</span><small>${esc(pl.p)}</small></div>
+   <div class="row"><select data-kind="${esc(id)}" aria-label="Job">${KINDS.map(k=>`<option ${k===a.kind?'selected':''}>${k}</option>`).join('')}</select>
+   ${a.kind==='man'?`<select data-tgt="${esc(id)}" aria-label="Man target"><option value="">pick receiver…</option>${elig.map(r=>`<option value="${esc(Object.keys(p.players).find(k=>p.players[k]===r))}" ${p.players[a.target_id]===r?'selected':''}>#${esc(r.j)} ${esc(r.n)} ${esc(r.p)}</option>`).join('')}</select>`:''}
+   ${a.kind==='zone'||a.kind==='gap'?`<button data-place="${esc(id)}" class="${arming&&on?'arm':''}">${arming&&on?'Click the field…':'Place landmark'}</button><span class="hint">${esc(lmText(a.landmark,p))}</span>`:''}
+   ${hasMotion?`<select data-mot="${esc(id)}" aria-label="Motion rule">${['unknown','travel','bump','hold'].map(k=>`<option ${k===a.motion_rule?'selected':''}>${k}</option>`).join('')}</select>`:''}</div></div>`}).join('')}</div></div>
+ <div><span class="lbl">Communication</span>
+  <label class="row"><input type="checkbox" id="ctag" ${t.comms_tagged?'checked':''} style="width:22px;height:22px"> I checked this play for calls and signals</label>
+  <div class="row" style="margin-top:6px"><button id="addc" ${sel?'':'disabled'}>Add signal by selected defender here</button></div>
+  <div class="hint">${t.comms.length?t.comms.map((c,i)=>`#${esc(p.players[c.player_id]?.j)} ${esc(p.players[c.player_id]?.n)} at frame ${c.frame+1} <button data-rmc="${i}" style="min-height:32px">Remove</button>`).join('<br>'):'No signals tagged.'}</div></div>
+ <div><label class="lbl" for="note">Note</label><textarea id="note" placeholder="Anything the grade should know (bust, check, disguise)">${esc(t.note)}</textarea></div>
+ <div class="row"><button class="pri" id="confirm">${st==='confirmed'?'Confirmed ✓ · next play':'Confirm play · next'}</button><button id="reset">Reset to draft</button></div>`;
+}
+// ---------- navigation ----------
+function load(i){
+ cur=(i+DATA.plays.length)%DATA.plays.length;const p=DATA.plays[cur];
+ sel=null;arming=false;stop();VB=geom(p);drawStatic(p);
+ frame=Math.max(0,(p.events.snap??0)-5);$('scrub').max=p.n-1;
+ $('desc').textContent=p.desc;renderTicks();renderList();renderPanel();draw();
+ try{location.hash='p'+p.id.replace(/[^0-9a-z-]/gi,'')}catch(e){}
+ const el=document.querySelector('.pl[aria-current=true]');el&&el.scrollIntoView({block:'nearest'});
+}
+function stop(){playing=false;clearInterval(timer);$('play').textContent='Play'}
+function play(){const p=DATA.plays[cur];if(frame>=p.n-1)frame=0;playing=true;$('play').textContent='Pause';
+ timer=setInterval(()=>{if(frame>=p.n-1){stop();return}frame++;draw()},1000/(p.fps*+$('speed').value))}
+function nextUnconfirmed(){const ps=DATA.plays;for(let k=1;k<=ps.length;k++){const i=(cur+k)%ps.length;if(status(ps[i])!=='confirmed')return i}return cur+1}
+
+// ---------- events ----------
+$('play').onclick=()=>playing?stop():play();
+$('back').onclick=()=>{stop();frame=Math.max(0,frame-1);draw()};
+$('fwd').onclick=()=>{stop();frame=Math.min(DATA.plays[cur].n-1,frame+1);draw()};
+$('scrub').oninput=e=>{stop();frame=+e.target.value;draw()};
+$('speed').onchange=()=>{if(playing){stop();play()}};
+$('ticks').onclick=e=>{const f=e.target.dataset.f;if(f!=null){stop();frame=+f;draw()}};
+$('mobsel').onchange=e=>load(+e.target.value);
+$('list').onclick=e=>{const r=e.target.closest('.pl');r&&load(+r.dataset.i)};
+$('list').onkeydown=e=>{if(e.key==='Enter'){const r=e.target.closest('.pl');r&&load(+r.dataset.i)}};
+function svgPoint(e){const s=$('field'),pt=s.createSVGPoint();pt.x=e.clientX;pt.y=e.clientY;return pt.matrixTransform(s.getScreenCTM().inverse())}
+$('field').onclick=e=>{
+ const p=DATA.plays[cur],g=e.target.closest('g[data-id]');
+ if(g&&!arming){const id=g.dataset.id;if(p.players[id].t==='D'){sel=sel===id?null:id;renderPanel();draw();
+   document.querySelector(`.def[data-def="${CSS.escape(id)}"]`)?.scrollIntoView({block:'nearest'})}return}
+ const a=sel&&tagOf(p).assignments[sel];
+ if(sel&&a&&(a.kind==='zone'||a.kind==='gap')){const q=svgPoint(e);arming=false;
+  const fx=VB.x1-q.y,fy=Math.min(53.3,Math.max(0,53.3-q.x));
+  edit(t=>{t.assignments[sel].landmark=[Math.round(fx*10)/10,Math.round(fy*10)/10]})}
+};
+$('panel').onchange=e=>{const el=e.target,p=DATA.plays[cur];
+ if(el.id==='cov'){const v=el.value;edit(t=>{t.coverage=v;t.man_zone=v==='Unknown'?'unknown':MANC.has(v)?'man':'zone'})}
+ else if(el.id==='ctag')edit(t=>{t.comms_tagged=el.checked});
+ else if(el.id==='note')edit(t=>{t.note=el.value});
+ else if(el.dataset.kind){const id=el.dataset.kind;edit(t=>{const a=t.assignments[id]||(t.assignments[id]={motion_rule:'unknown'});a.kind=el.value;
+   if(a.kind!=='man')a.target_id=null;if(a.kind!=='zone'&&a.kind!=='gap')a.landmark=null});sel=id;if(el.value==='zone'||el.value==='gap'){arming=true;renderPanel()}}
+ else if(el.dataset.tgt){const id=el.dataset.tgt;edit(t=>{t.assignments[id].target_id=el.value||null})}
+ else if(el.dataset.mot){const id=el.dataset.mot;edit(t=>{(t.assignments[id]||(t.assignments[id]={kind:'unknown'})).motion_rule=el.value})}
+};
+$('panel').onclick=e=>{const el=e.target.closest('[data-pick],[data-place],[data-ev],[data-evc],[data-rmc],#addc,#confirm,#reset');if(!el)return;
+ const p=DATA.plays[cur];
+ if(el.dataset.pick){sel=sel===el.dataset.pick?null:el.dataset.pick;arming=false;renderPanel();draw()}
+ else if(el.dataset.place){sel=el.dataset.place;arming=!arming;renderPanel();draw();if(arming)toast('Click the field where his zone is')}
+ else if(el.dataset.ev){const k=el.dataset.ev;edit(t=>{t.events[k]=frame});renderTicks()}
+ else if(el.dataset.evc){const k=el.dataset.evc;edit(t=>{delete t.events[k]});renderTicks()}
+ else if(el.dataset.rmc!=null){const i=+el.dataset.rmc;edit(t=>{t.comms.splice(i,1)})}
+ else if(el.id==='addc'&&sel){edit(t=>{t.comms.push({frame,player_id:sel,kind:'signal'});t.comms_tagged=true})}
+ else if(el.id==='confirm'){const t=JSON.parse(JSON.stringify(tagOf(p)));t.status='confirmed';t.updatedAt=Date.now();tags[p.id]=t;persist(p.id);toast('Confirmed');load(nextUnconfirmed())}
+ else if(el.id==='reset'){tags[p.id]=Object.assign(draftOf(p),{updatedAt:Date.now()});persist(p.id);renderPanel();renderList();draw();renderTicks()}
+};
+document.addEventListener('keydown',e=>{if(!DATA||/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName||''))return;
+ if(e.key===' '){e.preventDefault();playing?stop():play()}
+ else if(e.key==='ArrowRight'){stop();frame=Math.min(DATA.plays[cur].n-1,frame+1);draw()}
+ else if(e.key==='ArrowLeft'){stop();frame=Math.max(0,frame-1);draw()}
+ else if(e.key==='n'||e.key==='N')load(cur+1)});
+function exportJSON(){return JSON.stringify(tags,null,1)}
+$('copy').onclick=()=>{navigator.clipboard.writeText(exportJSON()).then(()=>toast('Tags copied')).catch(()=>toast('Copy was blocked by the browser'))};
+$('dl').onclick=()=>{dl.save({filename:'football-iq-tags.json',data:exportJSON()}).then(()=>toast('Saved')).catch(()=>toast('Download declined'))};
+
+// ---------- boot ----------
+(async()=>{
+ const sub=$('sub');
+ try{
+  const r=await fetch('plays.json');const total=+r.headers.get('content-length')||0;
+  const rd=r.body.getReader();let got=0,chunks=[];
+  for(;;){const {done,value}=await rd.read();if(done)break;chunks.push(value);got+=value.length;sub.textContent=`Loading plays… ${(got/1e6).toFixed(1)} MB${total?' of '+(total/1e6).toFixed(1)+' MB':''}`}
+  const buf=new Uint8Array(got);let o=0;for(const c of chunks){buf.set(c,o);o+=c.length}
+  DATA=JSON.parse(new TextDecoder().decode(buf));
+ }catch(e){sub.textContent='Could not load plays.json';return}
+ sub.textContent=`${DATA.title} · ${DATA.plays.length} pass plays`;
+ Object.assign(tags,lsGet());
+ const h=location.hash.slice(2);let start=DATA.plays.findIndex(p=>p.id===h);load(start<0?0:start);
+ try{
+  db=await claude.use('db');
+  if(db){
+   const to=setTimeout(()=>{$('save').textContent='Shared store not answering: saving in this browser'},10000);
+   db.collection('tags').onSnapshot(snap=>{clearTimeout(to);
+    for(const d of snap.docs){const v=d.data();const mine=tags[d.id];if(!mine||(v.updatedAt||0)>=(mine.updatedAt||0))tags[d.id]=JSON.parse(JSON.stringify(v))}
+    $('save').textContent='Synced with the shared store';renderList();renderPanel();draw();
+   },err=>{clearTimeout(to);$('save').textContent='Shared store unavailable: saving in this browser';db=null});
+  }else $('save').textContent='Saving in this browser only';
+ }catch(e){$('save').textContent='Saving in this browser only';db=null}
+ try{dl=await claude.use('downloads');if(dl)$('dl').hidden=false}catch(e){}
+})();
+}
+</script>
+</body>
+</html>

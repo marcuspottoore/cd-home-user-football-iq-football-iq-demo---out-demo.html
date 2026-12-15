@@ -63,6 +63,20 @@ def main(argv=None):
     b.add_argument("--out", default="football_iq_report.html")
     b.add_argument("--json")
 
+    t = sub.add_parser("tagger", help="export Big Data Bowl pass plays for the film-room tagger page")
+    t.add_argument("--tracking", required=True, nargs="+")
+    t.add_argument("--plays", required=True)
+    t.add_argument("--players-csv")
+    t.add_argument("--games-csv")
+    t.add_argument("--title", default="")
+    t.add_argument("--out", default="tagger/plays.json")
+
+    c = sub.add_parser("tags", help="convert tags saved by the tagger page into grader annotations")
+    c.add_argument("tags_json", help="JSON {play_id: tag} (the page's 'Copy tags JSON')")
+    c.add_argument("--plays-json", help="the tagger's plays.json (frame offsets)")
+    c.add_argument("--include-drafts", action="store_true")
+    c.add_argument("--out", default="annotations.json")
+
     v = sub.add_parser("video", help="(experimental) All-22 clip -> field-space play JSONL")
     v.add_argument("video")
     v.add_argument("--calibration", required=True)
@@ -104,6 +118,10 @@ def main(argv=None):
         n_pass = sum("pass_forward" in p.events for p in plays)
         games = sorted({p.play_id.split("-")[0] for p in plays})
         notes = []
+        n_tag = sum(bool(p.meta.get("tagged")) for p in plays)
+        if n_tag:
+            notes.append(f"{n_tag} of {len(plays)} plays use coach-confirmed calls from the film-room tagger; "
+                         "everything else is inferred.")
         if infer:
             calls = {}
             for p in plays:
@@ -135,6 +153,19 @@ def main(argv=None):
                                            "percentile": g.percentile} for m, g in r.grades.items()}}
                            for r in reports], fh, indent=2)
             print(f"wrote {a.json}")
+    elif a.cmd == "tagger":
+        from .ingest.bdb import load_bdb
+        from .tagger.build import export_plays, jerseys_from_tracking
+        plays = load_bdb(list(a.tracking), a.plays, a.players_csv, games_csv=a.games_csv, infer=True)
+        n = export_plays(plays, jerseys_from_tracking(list(a.tracking)), a.out, a.title)
+        print(f"wrote {a.out}: {n} pass plays. Publish it beside tagger/index.html.")
+    elif a.cmd == "tags":
+        from .tagger.build import tags_to_annotations
+        ann = tags_to_annotations(json.load(open(a.tags_json)), a.plays_json,
+                                  confirmed_only=not a.include_drafts)
+        with open(a.out, "w") as fh:
+            json.dump(ann, fh, indent=1)
+        print(f"wrote {a.out}: {len(ann)} plays. Grade with: football-iq bdb ... --annotations {a.out}")
     elif a.cmd == "video":
         from .video.all22 import detect_snap, process_video, to_play
         raw = process_video(a.video, a.calibration)

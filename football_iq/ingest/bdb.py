@@ -156,11 +156,12 @@ def load_bdb(tracking_csv: str | Path | list, plays_csv: str | Path, players_csv
             comms=[CommEvent(int(c["frame"]), str(c["player_id"]), c.get("kind", "signal"))
                    for c in a.get("comms", [])],
             top_speed={pid: float(speed[int(pid)]) for pid in tracks if int(pid) in speed},
-            meta={"comms_tagged": "comms" in a, "names": names, "ball_carrier": _s(a.get("ball_carrier")),
+            meta={"comms_tagged": bool(a.get("comms_tagged", bool(a.get("comms")))), "names": names, "ball_carrier": _s(a.get("ball_carrier")),
                   "description": str(meta_row.get("playDescription", "")),
                   "pass_result": str(meta_row.get("PassResult", meta_row.get("passResult", ""))),
-                  "charted_man_zone": _clean(meta_row.get("pff_manZone")),
-                  "charted_coverage": _clean(meta_row.get("pff_passCoverage"))},
+                  "charted_man_zone": _clean(a.get("man_zone")) or _clean(meta_row.get("pff_manZone")),
+                  "charted_coverage": _clean(a.get("coverage")) or _clean(meta_row.get("pff_passCoverage")),
+                  "tagged": bool(a.get("assignments"))},
         )
         if infer:
             from .infer import infer_play

@@ -107,6 +107,36 @@ scale.
 player has 15–75 reps, and the shrinkage is doing its job. Read the "film to pull" lists
 (the worst reps, with the play-by-play line) rather than the composite.
 
+### Tagging the real calls (film-room tagger)
+
+The grades are only as good as the calls behind them. `tagger/index.html` is a page that
+replays each pass play on a top-down field from the tracking data. It pre-fills the
+auto-tagger's guess as a draft. A coach then scrubs the play and confirms or corrects:
+
+* the coverage
+* each defender's job: man and on whom, zone and where (click the field), rush, gap
+* the motion rule
+* the pressure and breakdown frames
+* communication signals
+
+```bash
+football-iq tagger --tracking bdb/Data/tracking_gameId_2017090700.csv --plays bdb/Data/plays.csv --players-csv bdb/Data/players.csv --games-csv bdb/Data/games.csv --title "KC at NE · Sept 7, 2017" --out tagger/plays.json
+```
+
+Serve `tagger/` (or publish it as a Claude artifact, where tags save to the artifact's
+database). Then convert the saved tags. Only confirmed plays count:
+
+```bash
+football-iq tags tags.json --plays-json tagger/plays.json --out annotations.json
+```
+
+```bash
+football-iq bdb ... --annotations annotations.json
+```
+
+Tagged players are graded against the coach's call. Untagged players on the same play are
+still inferred, and the report says how many plays were confirmed.
+
 `examples/annotations_example.json` shows the tag format: assignments, plus events that
 tracking can't produce (`breakdown`, `pressure`), passer, target and communication cues.
 
@@ -162,5 +192,7 @@ football_iq/
   ingest/infer.py    auto-tagger: roles, coverage call, landmarks, events
   ingest/native.py   football-iq JSONL format
   video/all22.py     experimental All-22 -> tracks front end
-  cli.py             demo | eval | bdb | video
+  tagger/build.py    export plays for the tagger page; tags -> annotations
+  cli.py             demo | eval | bdb | tagger | tags | video
+tagger/              film-room tagger page (index.html + plays.json for the 2017 game)
 ```

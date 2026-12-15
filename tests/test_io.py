@@ -106,3 +106,30 @@ def test_peer_normalization_needs_enough_players():
     a = evaluate_all(plays, ["D"])[0].grades["reaction_time"].raw
     b = evaluate_all(plays, ["D"], normalize="position")[0].grades["reaction_time"].raw
     assert a == b          # one player is not a peer group: scores stay absolute
+
+
+def test_tagger_roundtrip(tmp_path):
+    """Export -> a coach's tag -> annotations -> loader uses the tagged call, not the inferred one."""
+    from football_iq.tagger.build import export_plays, tags_to_annotations
+    _bdb_2017_style(tmp_path)
+    args = (tmp_path / "t.csv", tmp_path / "p.csv", tmp_path / "pl.csv")
+    plays = load_bdb(*args, games_csv=tmp_path / "g.csv", infer=True)
+    assert export_plays(plays, {"5": 24}, tmp_path / "plays.json", "t") == 1
+    exported = json.loads((tmp_path / "plays.json").read_text())["plays"][0]
+    assert exported["draft"]["assignments"]["5"]["kind"] == "man"
+    f0 = exported["f0"]
+    tag = {"9-3": {"status": "confirmed", "f0": f0, "coverage": "Cover 3", "man_zone": "zone",
+                   "events": {"pressure": 20 - f0},
+                   "assignments": {"5": {"kind": "zone", "landmark": [80, 43], "motion_rule": "unknown"},
+                                   "6": {"kind": "man", "target_id": None}},   # incomplete
+                   "comms": [], "comms_tagged": True}}
+    ann = tags_to_annotations(tag, tmp_path / "plays.json")
+    assert ann["9-3"]["events"]["pressure"] == 20
+    assert ann["9-3"]["assignments"]["6"]["kind"] == "unknown"
+    assert tags_to_annotations({"9-3": {**tag["9-3"], "status": "edited"}}) == {}
+    (tmp_path / "a.json").write_text(json.dumps(ann))
+    p = load_bdb(*args, games_csv=tmp_path / "g.csv", annotations=tmp_path / "a.json", infer=True)[0]
+    assert p.assignments["5"].kind.value == "zone" and not p.assignments["5"].inferred
+    assert p.assignments["7"].inferred                       # untagged player still inferred
+    assert p.meta["coverage_call"].startswith("zone") and "charted" in p.meta["coverage_call"]
+    assert p.events["pressure"] == 20 and p.meta["comms_tagged"]
